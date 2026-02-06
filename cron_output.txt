@@ -1,0 +1,18 @@
+[32m2026-02-03 22:48:30.860[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: read_file[0m
+[32m2026-02-03 22:48:31.982[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: write_file[0m
+[32m2026-02-03 22:48:31.982[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: edit_file[0m
+[32m2026-02-03 22:48:31.982[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: list_dir[0m
+[32m2026-02-03 22:48:31.993[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: exec[0m
+[32m2026-02-03 22:48:31.994[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: web_search[0m
+[32m2026-02-03 22:48:31.994[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: web_fetch[0m
+[32m2026-02-03 22:48:31.994[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: list_cron_jobs[0m
+[32m2026-02-03 22:48:31.994[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: add_cron_job[0m
+[32m2026-02-03 22:48:31.994[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: remove_cron_job[0m
+[32m2026-02-03 22:48:31.994[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.tools.registry[0m:[36mregister[0m:[36m19[0m - [34m[1mRegistered tool: enable_cron_job[0m
+[32m2026-02-03 22:48:31.997[0m | [1mINFO    [0m | [36mnanobot_core.cron.service[0m:[36m_execute_job[0m:[36m218[0m - [1mCron: executing job 'cron-test-runner' (a00418ab)[0m
+[32m2026-02-03 22:48:31.998[0m | [1mINFO    [0m | [36mnanobot_core.agent.loop[0m:[36mprocess[0m:[36m83[0m - [1mProcessing message: Write hi with current timestamp to D:/nanobot-main...[0m
+[32m2026-02-03 22:48:32.000[0m | [34m[1mDEBUG   [0m | [36mnanobot_core.agent.loop[0m:[36mprocess[0m:[36m100[0m - [34m[1mIteration 1/20[0m
+
+[NB] 
+[32m2026-02-03 22:48:35.351[0m | [1mINFO    [0m | [36mnanobot_core.cron.service[0m:[36m_execute_job[0m:[36m227[0m - [1mCron: job 'cron-test-runner' completed[0m
+[OK] Job executed
